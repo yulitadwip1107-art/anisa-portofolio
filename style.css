@@ -78,16 +78,16 @@ nav a:hover {
 
 .hero h1 {
     font-size: 55px;
-    color: #244d7e;
+    color: #754858;
     margin: 15px 0;
 }
 
 .hero h1 span {
-    color: #3989dc;
+    color: #e88eae;
 }
 
 .hero h3 {
-    color: #5685b8;
+    color: #c77996;
     font-size: 23px;
     margin-bottom: 15px;
 }
@@ -101,7 +101,7 @@ nav a:hover {
 .btn {
     display: inline-block;
     padding: 13px 28px;
-    background: #3989dc;
+    background: #e88eae;
     color: white;
     text-decoration: none;
     border-radius: 30px;
@@ -110,7 +110,7 @@ nav a:hover {
 }
 
 .btn:hover {
-    background: #2468b4;
+    background: #d96c93;
     transform: translateY(-3px);
 }
 
@@ -132,16 +132,14 @@ section:not(.hero) p {
 }
 
 #about, #projects {
-    background: white;
+    background: #ffffff;
     margin: 35px 5%;
     border-radius: 35px;
-    box-shadow: 0 5px 20px rgba(50, 100, 160, 0.06);
+    box-shadow: 0 5px 20px rgba(220, 130, 160, 0.010);
 }
 
 #skills {
-    background: #e5f2ff;
-    border-radius: 70px;
-    margin: 35px 0;
+    background: #fce4ec;
 }
 
 #contact {
@@ -150,7 +148,7 @@ section:not(.hero) p {
 
 footer {
     padding: 25px;
-    background: #244d7e;
+    background: #e88eae;
     color: white;
     text-align: center;
 }
