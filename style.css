@@ -292,3 +292,12 @@ footer {
 .contact-box p {
     margin-bottom: 25px;
 }
+.instagram-btn {
+    background: linear-gradient(135deg, #F4A9C4, #D96C93);
+    margin-top: 15px;
+}
+
+.instagram-btn:hover {
+    background: #C85B83;
+    transform: translateY(-3px);
+}
