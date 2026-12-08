@@ -47,13 +47,13 @@ nav ul {
 
 nav a {
     text-decoration: none;
-    color: #405979;
+    color: #8f6575;
     font-weight: bold;
     font-size: 14px;
 }
 
 nav a:hover {
-    color: #3989dc;
+    color: #e88eae;
 }
 
 .hero {
@@ -61,7 +61,7 @@ nav a:hover {
     padding: 100px 10%;
     display: flex;
     align-items: center;
-    background: linear-gradient(120deg, #dceeff, #f8fbff, #eaf5ff);
+    background: linear-gradient(120deg, #fce4ec, #fff5f8, #f8dce7);
     border-radius: 0 0 90px 90px;
 }
 
